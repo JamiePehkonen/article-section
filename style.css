@@ -1,0 +1,29 @@
+body{
+
+}
+
+
+.header{
+    background-color: lemonchiffon;
+    padding: 10px;
+    color: tomato;
+
+
+
+}
+
+.nav{
+  background-color: lightblue;
+}
+
+.dogs{
+    background-color: papayawhip;
+    padding: 10px;
+    color: tomato;
+}
+
+
+.footer{
+   background-color: palevioletred;
+}
+
